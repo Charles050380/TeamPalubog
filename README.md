@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # liceoUSTMS
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -46,3 +47,14 @@ npm run build
 ```sh
 npm run lint
 ```
+=======
+# CodeMasters
+
+## Group Members
+- Ralph Teodora
+- Rain Robert Bacabis
+- Charles David Navarez
+
+## Project Description
+Our group will develop a simple student task management system that helps students organize assignments, deadlines, and course activities.
+>>>>>>> 43713e51c2529d2e6a72a07fbd029a460742d811
